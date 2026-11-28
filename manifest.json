@@ -1,0 +1,1 @@
+{"background_color":"#121212","description":"Simple mobile calculator. Type 2026 and press = to open Spotify.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"name":"Calculator","orientation":"portrait","scope":"./","short_name":"Calculator","start_url":"./index.html","theme_color":"#121212"}
